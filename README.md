@@ -82,3 +82,10 @@ This is a working space, not a marketing surface. Content evolves as I learn, bu
 - Docs: https://docs.andrewkelly.de
 - GitHub: https://github.com/KellyAndrew
 - Contact: hello@andrewkelly.de
+
+---
+
+## License
+
+- **Posts and images** (`src/data/blog/`, `public/images/`): © Andrew Kelly. All rights reserved.
+- **Site code**: based on the [AstroPaper](https://github.com/satnaing/astro-paper) theme, [MIT License](LICENSE) © Sat Naing.
